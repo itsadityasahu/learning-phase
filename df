@@ -1,0 +1,20 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex a135832..6114853 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -1,2 +1,3 @@[m
+ *.log[m
+[31m-dir/[m
+\ No newline at end of file[m
+[32m+[m[32m/dir/[m
+[32m+[m[32mstatic/dir/[m
+\ No newline at end of file[m
+[1mdiff --git a/static/aab.txt b/static/aab.txt[m
+[1mindex d29f162..d163131 100644[m
+[1m--- a/static/aab.txt[m
+[1m+++ b/static/aab.txt[m
+[36m@@ -1 +1 @@[m
+[31m-gsjhx[m
+\ No newline at end of file[m
+[32m+[m[32mgsjhxdrgbz[m
+\ No newline at end of file[m
